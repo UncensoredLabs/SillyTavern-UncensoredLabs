@@ -1,0 +1,17 @@
+{
+    "display_name": "UncensoredLabs",
+    "author": "UncensoredLabs",
+    "version": "1.0.0",
+    "homePage": "https://github.com/UncensoredLabs/SillyTavern-UncensoredLabs",
+    "minimum_client_version": "1.20.0",
+    "js": "index.js",
+    "loading_order": 100,
+    "auto_update": true,
+    "hooks": {
+        "activate": "onActivate",
+        "enable": "onActivate",
+        "disable": "onDisable",
+        "delete": "onDisable",
+        "clean": "onDisable"
+    }
+}
