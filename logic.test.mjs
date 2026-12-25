@@ -4,13 +4,16 @@ import { adjustUncensoredLabsRequest, normalizeReasoningEffort } from './logic.j
 
 test('keeps supported reasoning_effort unchanged on models that allow none', () => {
     assert.equal(normalizeReasoningEffort('qwen4-35b-a3b-abliterated', 'none'), 'none');
+    assert.equal(normalizeReasoningEffort('qwen4-35b-a3b-abliterated:free', 'none'), 'none');
     assert.equal(normalizeReasoningEffort('deepseek-v4.1-flash-1214-abliterated', 'max'), 'max');
 });
 
 test('omits reasoning_effort="none" on models that always reason', () => {
+    assert.equal(normalizeReasoningEffort('glm-5.4-abliterated', 'none'), undefined);
     assert.equal(normalizeReasoningEffort('glm-5.3-abliterated', 'none'), undefined);
     assert.equal(normalizeReasoningEffort('kimi-k3.1-pro-abliterated', 'none'), undefined);
     assert.equal(normalizeReasoningEffort('mistral-5-nano-abliterated', 'none'), undefined);
+    assert.equal(normalizeReasoningEffort('mistral-5-nano-abliterated:free', 'none'), undefined);
 });
 
 test('maps intermediate SillyTavern effort levels to supported UncensoredLabs values', () => {

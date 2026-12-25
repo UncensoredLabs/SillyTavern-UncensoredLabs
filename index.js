@@ -41,6 +41,7 @@ const MODELS = {
         { id: 'deepseek-v4.1-flash-1214', label: 'DeepSeek V4.1 Flash 1214' },
         { id: 'kimi-k3.1-pro-abliterated', label: 'Kimi K3.1 Pro Abliterated' },
         { id: 'kimi-k3.1-pro', label: 'Kimi K3.1 Pro' },
+        { id: 'glm-5.4-abliterated', label: 'GLM-5.4 Abliterated' },
         { id: 'glm-5.3-abliterated', label: 'GLM-5.3 Abliterated' },
         { id: 'glm-5.3-flash-abliterated', label: 'GLM-5.3 Flash Abliterated' },
         { id: 'minimax-m3.1-flash', label: 'MiniMax M3.1 Flash' },

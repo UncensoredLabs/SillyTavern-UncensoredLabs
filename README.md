@@ -37,8 +37,8 @@ UncensoredLabs provides an OpenAI-compatible Chat Completions API with Zero Data
 
 ## Good to know
 
-- Free-tier models (`qwen4-35b-a3b-abliterated`, `mistral-5-nano-abliterated`) require a verified email and have free-tier rate/context limits (10 RPM, 2 concurrency, 262,144 max context, 32,768 max output).
-- `glm-5.3-abliterated` is text + tools only (no image input). The other live models support text, streaming, tools, and images.
+- Free-tier models (`qwen4-35b-a3b-abliterated`, `mistral-5-nano-abliterated`, also addressable with `:free`) require a verified email and have free-tier rate/context limits (10 RPM, 2 concurrency, 262,144 max context, 32,768 max output).
+- `glm-5.3-abliterated` is text + tools only (no image input). The other 9 live models (including `glm-5.4-abliterated`, `deepseek-v4.1-flash-1214-abliterated`, and `kimi-k3.1-pro-abliterated`) support text, streaming, tools, and images.
 - `deepseek-v4.1-flash-1214`, `deepseek-v4.1-flash-1214-abliterated`, and `qwen4-35b-a3b-abliterated` support `reasoning_effort` values `none`, `low`, `high`, `max`; all other live models support `low`, `high`, `max`.
 
 ## Support

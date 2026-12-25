@@ -16,6 +16,7 @@ export const MODEL_REASONING_EFFORTS = Object.freeze({
     'mistral-5-nano-abliterated': ['low', 'high', 'max'],
     'kimi-k3.1-pro': ['low', 'high', 'max'],
     'kimi-k3.1-pro-abliterated': ['low', 'high', 'max'],
+    'glm-5.4-abliterated': ['low', 'high', 'max'],
     'glm-5.3-abliterated': ['low', 'high', 'max'],
     'glm-5.3-flash-abliterated': ['low', 'high', 'max'],
 });
@@ -49,7 +50,10 @@ export function normalizeReasoningEffort(model, effort) {
         return effort;
     }
 
-    const supported = model ? MODEL_REASONING_EFFORTS[model] : undefined;
+    const baseModel = typeof model === 'string' && model.endsWith(':free')
+        ? model.slice(0, -':free'.length)
+        : model;
+    const supported = baseModel ? MODEL_REASONING_EFFORTS[baseModel] : undefined;
     if (!supported) {
         return effort;
     }
